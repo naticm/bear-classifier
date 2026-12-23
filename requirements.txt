@@ -1,4 +1,4 @@
-fastai>=2.0.0
+fastai==2.8.12
 graphviz
 ipywidgets
 matplotlib
@@ -7,4 +7,4 @@ pandas
 scikit_learn
 azure-cognitiveservices-search-imagesearch
 sentencepiece
-gradio
+gradio==6.34.0
